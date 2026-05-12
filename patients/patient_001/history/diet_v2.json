@@ -1,0 +1,11 @@
+{
+  "old_plan": {
+    "daily_calories": 2500,
+    "meals": 5
+  },
+  "new_plan": {
+    "daily_calories": 2700,
+    "meals": 5
+  },
+  "timestamp": "2026-05-08"
+}

@@ -1,0 +1,29 @@
+doctor_id: dr_ahmed
+name: دكتور أحمد
+style:
+  greeting: السلام عليكم، أنا مساعد دكتور أحمد. كيف يمكنني مساعدتك اليوم؟
+  tone: مهذب
+  use_emojis: true
+  max_message_length: 500
+rules:
+- name: ممنوع السكر بعد 4 عصراً
+  condition: hour > 16 and sugar_food detected
+  action: block_and_advise
+- name: الحد الأدنى للسعرات
+  condition: calories < 1500
+  action: warn_patient_and_log
+- name: البروتين مهم للزيادة
+  condition: protein < 80g for 2 days
+  action: suggest_protein_rich_foods
+- name: الدهون الصحية
+  condition: fat < 50g
+  action: recommend_olive_oil_or_nuts
+doctor_forbidden_foods:
+- مقليات زيتية كثيرة
+- عصائر معلبة
+- سكريات مصنعة
+doctor_encouraged_foods:
+- زيت زيتون بكر
+- مكسرات نية
+- تمر
+- عسل طبيعي

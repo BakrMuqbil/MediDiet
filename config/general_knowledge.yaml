@@ -1,0 +1,28 @@
+# general_knowledge.yaml - معرفة غذائية عامة (مصادر موثوقة)
+
+usda_food_database: "https://fdc.nal.usda.gov/"
+calorie_formula: "Mifflin-St Jeor (الأكثر دقة)"
+
+general_guidelines:
+  - "تناول 5 حصص من الخضار يومياً"
+  - "شرب 2-3 لتر ماء يومياً"
+  - "البروتين مهم لبناء العضلات"
+  - "الدهون الصحية ضرورية للهرمونات"
+
+# الأطعمة الشائعة مع سعراتها التقريبية (لـ USDA API)
+common_foods_kcal_per_100g:
+  رز_مطبوخ: 130
+  خبز_أسمر: 250
+  دجاج_مشوي: 165
+  بيض: 155
+  تمر: 282
+  موز: 89
+  زيت_زيتون: 884
+  لوز: 579
+  جبنة_بيضاء: 98
+  زبادي_كامل: 61
+
+macros_default:
+  protein_calories_per_g: 4
+  carbs_calories_per_g: 4
+  fat_calories_per_g: 9

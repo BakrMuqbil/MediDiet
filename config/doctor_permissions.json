@@ -1,0 +1,42 @@
+{
+  "doctor_id": "dr_ahmed",
+  "version": 1,
+   
+  "permissions": {
+    "calculate_calories": {
+      "allowed": true,
+      "requires_approval": false,
+      "description": "حساب سعرات الوجبة"
+    },
+    "modify_diet_plan": {
+    "allowed": false,
+    "requires_approval": true,
+    "description": "تعديل الخطة الغذائية (يقتصر على الطبيب فقط)"
+    },
+    "suggest_supplement": {
+      "allowed": false,
+      "requires_approval": true,
+      "description": "اقتراح مكمل غذائي (ممنوع بدون طبيب)"
+    },
+    "interpret_lab_result": {
+      "allowed": false,
+      "requires_approval": true,
+      "description": "تفسير تحاليل طبية (ممنوع)"
+    },
+    "detect_danger": {
+      "allowed": true,
+      "requires_approval": false,
+      "description": "اكتشاف حالات خطيرة وإخطار الطبيب"
+    },
+    "send_alert": {
+      "allowed": true,
+      "requires_approval": false,
+      "description": "إرسال تنبيه للمريض"
+    },
+    "answer_general_questions": {
+      "allowed": true,
+      "requires_approval": false,
+      "description": "إجابة أسئلة عامة عن التغذية"
+    }
+  }
+}
